@@ -19,11 +19,15 @@
 
     <link rel="stylesheet" href="styles.css">
 
-    <!-- ⚠️ LAB 16 — PASO 3:
-         Este script se carga sin "defer", lo que BLOQUEA el renderizado
-         visual de la página mientras el navegador lo descarga y ejecuta.
-         Solución: agregar el atributo defer →  <script src="app.js" defer> -->
-    <script src="app.js"></script>
+    <script src="app.js" defer></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-NLN5CDBMCT"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag("js", new Date());
+      gtag("config", "G-NLN5CDBMCT");
+    </script>
 </head>
 <body>
 
@@ -92,11 +96,11 @@
                 </div>
 
                 <div class="project-card">
-                    <img src="images/Blog Personal.jpg" alt="Proyecto 3 - Blog Personal">
+                    <img src="images/Blog Personal.webp" alt="Proyecto 3 - Blog Personal">
                     <div class="card-content">
                         <span class="badge">CSS Grid</span>
                         <h3>Blog Personal</h3>
-                        <p>Blog con sistema de categorías, búsqueda en tiempo real y modo oscuro.</p>
+                        <p>Blog con ssistema de categorías, búsqueda en tiempo real y modo oscuro.</p>
                     </div>
                 </div>
 
